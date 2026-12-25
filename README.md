@@ -46,4 +46,3 @@ Key Highlights (Recruitment Points)
    └──> [Write Final Walkthrough & Report]
 
 Tip on the Semperis Repo: Treat it as your live lab. Clone or use it to deploy the vulnerable setup in your test tenant, explore the specific challenges, and use that environment to verify your understanding and remedies.
-Should we begin by setting up the repository structure, or do you want to dive into the lab first?
